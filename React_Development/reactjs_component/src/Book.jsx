@@ -1,14 +1,23 @@
-import React from 'react'
 import PropTypes from 'prop-types'
+import React, { Component } from 'react'
 
-const Book = props => {
-  return (
-    <div className='book'>
-      <h1>{props.title}</h1>
-      <p>{props.author}</p>
-      <p>{props.price}</p>
-    </div>
-  )
+export class Book extends Component {
+  static propTypes = {}
+
+  render() {
+    return (
+      <div className='book'>
+        <h1>{this.props.title}</h1>
+        <p>{this.props.author}</p>
+        <p>{this.props.price}</p>
+      </div>
+    )
+  }
+}
+Book.defaultProps={
+  title:'ချစ်လျက်နဲ့၀ေးခဲ့ပြီ',
+  author:'unknown',
+  price:'unknown'
 }
 
 Book.propTypes = {
@@ -16,5 +25,6 @@ Book.propTypes = {
   author:PropTypes.string,
   price:PropTypes.number
 }
+
 
 export default Book
