@@ -1,7 +1,6 @@
-# React with prop-types(rec)
+# React with prop-types(rafcp)
 
-# Class Component(rcep)
+# Class Component(rafcp)
 
-Rcep→class component + propTypes validation
-npm install prop-types
+arrow function with prop type
 
