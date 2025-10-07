@@ -1,13 +1,15 @@
-import React from 'react'
+import React, { Component } from 'react'
 
-const Book = ({title,author,price}) => {
-  return (
-    <div className='book'>
-        <h1>{title}</h1>
-        <p>Auther : {author}</p>
-        <p>Price : {price}</p>
+export class Book extends Component {
+  render() {
+    return (
+      <div className='book'>
+        <h1>{this.props.title}</h1>
+        <p>Auther : {this.props.author}</p>
+        <p>Price : {this.propsprice}</p>
     </div>
-  )
+    )
+  }
 }
 
 export default Book
