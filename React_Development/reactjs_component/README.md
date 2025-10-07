@@ -1,8 +1,7 @@
-# React with prop(rec)
+# React with prop-types(rec)
 
-# Class Component(rce)
+# Class Component(rcep)
 
-
-"prop" stand for "properties" but it is a concept in ReactJS
-Bisically this is a object  it store a value of attribute of a tags
+Rcep→class component + propTypes validation
+npm install prop-types
 
